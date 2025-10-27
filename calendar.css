@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: blueviolet;
+}
+
+.wrapper {
+  width: 376px;
+  background-color: #f8f8f8;
+}
+
+.wrapper .header {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 25px 20px 10px 20px;
+  justify-content: space-between;
+}
+
+.wrapper .header .month-date {
+  width: 35%;
+}
+
+.wrapper .header input {
+  width: 73px;
+  height: 38px;
+  background-color: #f8f8f8;
+  padding-left: 15px;
+  margin-left: 25px;
+  margin-right: 25px;
+  color: #474747;
+  border: 1px solid rgb(190, 188, 188);
+}
+
+.header .current-date {
+  font-size: 1.45rem;
+  font-weight: 500;
+}
+
+.wrapper .header .icons {
+  width: 50px;
+}
+
+.header .icons span {
+  height: 20px;
+  width: 20px;
+  margin: 0 1px;
+  cursor: pointer;
+  text-align: center;
+  border-radius: 50%;
+}
+
+.header .icons span:hover {
+  background: #f2f2f2;
+}
+
+.header .icons span:last-child {
+  margin-right: 10px;
+}
+
+.calendar {
+  padding: 20px;
+}
+
+.calendar ul {
+  display: flex;
+  list-style-type: none;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.calendar .days {
+  margin-bottom: 20px;
+}
+
+.calendar .weeks li {
+  font-weight: 500;
+}
+
+.calendar ul li {
+  position: relative;
+  width: calc(100% / 7);
+}
+
+.calendar .days li {
+  z-index: 1;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.days li.inactive {
+  color: #aaa;
+}
+
+.days li.active {
+  color: #fff;
+}
+
+.calendar .days li::before {
+  position: absolute;
+  content: "";
+  width: 40px;
+  height: 40px;
+  top: 50%;
+  left: 50%;
+  z-index: -1;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.days li:hover::before {
+  background: #f2f2f2;
+}
+
+.days li.active::before {
+  background: rgb(112, 112, 243);
+}
